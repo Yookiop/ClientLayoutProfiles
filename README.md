@@ -1,6 +1,6 @@
 # Client Layout Profiles
 
-Choose an OSRS game client layout for each RuneLite configuration profile. The selected layout is applied after login, so each account can start with its own fixed or resizable classic or modern layout.
+Choose an OSRS game client layout for each RuneLite configuration profile. The selected layout is applied after login, so each account can start with its own fixed classic or resizable classic or modern layout.
 
 ## Set up one layout per account
 

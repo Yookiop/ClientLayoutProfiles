@@ -4,7 +4,6 @@ public enum ClientLayout
 {
 	DO_NOT_APPLY(-1, "Do not apply"),
 	FIXED_CLASSIC(0, "Fixed - Classic layout"),
-	FIXED_MODERN(1, "Fixed - Modern layout"),
 	RESIZABLE_CLASSIC(2, "Resizable - Classic layout"),
 	RESIZABLE_MODERN(3, "Resizable - Modern layout");
 
